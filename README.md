@@ -9,3 +9,5 @@
 - **[試算表專案追蹤同步](https://github.com/highhao/google-sheets-sync)**：多人資料同步與欄位衝突處理。
 - **[酒類商品資料擷取](https://github.com/highhao/alcohol-product-scraper)**：靜態／動態來源擷取與商品欄位統一。
 - **[Flask 電商網站](https://github.com/highhao/flask-ecommerce)**：商品、購物車、訂單與付款整合。
+- **[Java 計算機](https://github.com/highhao/java-calculator-demo)**：四則運算、精度處理與 Undo／Redo。
+- **[電商轉盤抽獎](https://github.com/highhao/java-lottery-demo)**：共享庫存、會員抽獎與資料庫交易一致性。
